@@ -15,7 +15,7 @@ export default function HeroSection() {
   ];
 
   return (
-    <div className="relative w-full bg-[#070505] text-white flex flex-col items-center justify-between min-h-screen px-6 py-16 font-sans select-none overflow-hidden">
+    <div className="relative w-full bg-[#000000] text-white flex flex-col items-center justify-between min-h-screen px-6 py-16 font-sans select-none overflow-hidden">
       
       {/* ─── BACKGROUND IMAGE HOLDER ────────────────────────────────────── */}
       {/* This layer controls the background globe exactly according to your screenshots */}

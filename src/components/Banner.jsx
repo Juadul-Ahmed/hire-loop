@@ -1,12 +1,13 @@
 "use client";
 
-import { Search } from "lucide-react";
+import { MapPin } from "@gravity-ui/icons";
+import { Locate, Search } from "lucide-react";
 
 export default function HeroSection() {
   return (
     <section className="relative overflow-hidden bg-black text-white">
       {/* Background Glow */}
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(99,102,241,0.15),transparent_60%)]" />
+      {/* <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(99,102,241,0.15),transparent_60%)]" /> */}
 
       {/* Small particles */}
       <div className="absolute inset-0 opacity-40">
@@ -52,6 +53,7 @@ export default function HeroSection() {
 
           {/* Location Input */}
           <div className="flex flex-1 items-center px-5 py-4">
+          <MapPin className="mr-3 text-gray-400" size={18}/>
             <input
               type="text"
               placeholder="Location or Remote"
